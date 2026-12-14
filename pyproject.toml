@@ -22,7 +22,7 @@ dependencies = [
     "pydantic-settings~=2.13",
     "pyyaml~=6.0",
     "types-aiobotocore[s3]~=3.4",
-    "uvloop~=0.23.0",
+    "uvloop~=0.24.0",
 ]
 
 [dependency-groups]
